@@ -15,6 +15,16 @@ One strand of this conversation argues that *no single framework* — no one ide
 
 A fair caution: this is a **big-picture framing, not a programme**. We include it because it's the backdrop a lot of citizen-infrastructure thinking is responding to — and it pairs naturally with the [epistemic case for democracy](/concepts/epistemic-democracy/) (diverse groups thinking better together) and [cargo cult democracy](/concepts/cargo-cult-democracy/) (build the people, not just the machinery).
 
+## A critique: does the word hide the causes?
+
+In one breakout discussion at a 2024 Participatory Grantmaking Community webinar, participants asked whether the term "polycrisis" can obscure the impacts of capitalism. They also raised the question of whether funders acknowledge where their grant money comes from.
+
+Participants in that breakout also contrasted how funders in the Global North can see a crisis as something happening internationally, while people living through it experience it as local and ongoing. That distinction is one reason to let [affected communities define the crisis](/concepts/participatory-grantmaking/#the-political-point).
+
+A broad framing can show how crises connect. The breakout discussion asks what a label like "polycrisis" might leave out.
+
 ## Sources
+
+- **Participatory Grantmaking During Polycrisis**: Participatory Grantmaking Community webinar, 2024 (the breakout critique above): [youtube.com/watch?v=8OS0knZwh28](https://www.youtube.com/watch?v=8OS0knZwh28).
 
 - Brandon Norgaard, Nicholas Hedlund & Claudia Meglin — *Mapping an Ecology of Integrative Approaches to Addressing the Metacrisis* (Institute of Applied Metatheory, 2025): [appliedmetatheory.org](https://appliedmetatheory.org/mapping-ecology-integrative-approaches-addressing-metacrisis/).
