@@ -43,9 +43,24 @@ test('framework accessibility and layout adapters do not replace interaction own
   assert.match(head, /mobile-starlight-toc summary/);
   assert.match(head, /input\.pagefind-ui__search-input/);
   assert.match(head, /aria-label/);
-  assert.match(head, /attributeFilter: \['aria-expanded'\]/);
+  assert.doesNotMatch(head, /starlight-menu-button|aria-expanded/);
   assert.doesNotMatch(head, /addEventListener\(['"](?:click|keydown)|fetch\(/);
   assert.match(head, /<noscript set:html=/);
+});
+
+test('mobile menu presentation follows the native Starlight popover without replacing its behavior', () => {
+  const css = readFileSync('src/styles/open-index.css', 'utf8');
+  assert.match(css, /\.sl-menu-button\s*\{[^}]*background: var\(--cibc-color-action\)/);
+  assert.match(css, /\.sl-menu-button:has\(~ :popover-open\)/);
+  assert.doesNotMatch(css, /starlight-menu-button/);
+  const noScript = readFileSync('src/components/FoundationHead.astro', 'utf8').match(/^<noscript.*$/m)[0];
+  assert.match(noScript, /\.sidebar \.sl-menu-button\{position:absolute;top:var\(--sl-nav-pad-y\)\}/);
+  assert.doesNotMatch(noScript, /sl-menu-button[^}]*display:none|starlight__sidebar/);
+  assert.match(css, /@supports not selector\(:popover-open\)/);
+  const fallback = css.slice(css.indexOf('@supports not selector(:popover-open)'), css.indexOf('/* Retain full-word title space'));
+  assert.doesNotMatch(fallback, /@media|\border:/);
+  assert.match(fallback, /\.main-frame\s*\{[^}]*padding-top: 0;[^}]*padding-inline-start: 0;/);
+  assert.match(css, /\.sidebar-pane\s*\{[^}]*position: static;[^}]*display: block;/);
 });
 
 test('responsive chrome and Pagefind feedback use intrinsic space rather than clipped text', () => {
