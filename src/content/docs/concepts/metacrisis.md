@@ -17,11 +17,11 @@ A fair caution: this is a **big-picture framing, not a programme**. We include i
 
 ## A critique: does the word hide the causes?
 
-Not everyone working inside these crises is comfortable with the framing. In a breakout discussion at a 2024 webinar of the Participatory Grantmaking Community, participants pushed on whether "polycrisis" obscures more than it explains. Calling the tangle a knot of crises can leave out what is pulling the threads tight: in their view, the impacts of capitalism. And for funders, they argued, being honest about causes includes acknowledging where their own grant money comes from.
+In one breakout discussion at a 2024 Participatory Grantmaking Community webinar, participants asked whether the term "polycrisis" can obscure the impacts of capitalism. They also raised the question of whether funders acknowledge where their grant money comes from.
 
-The same group raised a second point about who gets to call something a crisis. Funders in the global north often read "crisis" as an *international* category: something happening elsewhere, episodically, that calls for an emergency response. For the people living it, the crisis is local and continuous. That is the practitioners' case for letting [the affected community define the crisis](/concepts/participatory-grantmaking/#the-political-point) rather than the funder.
+Participants in that breakout also contrasted how funders in the Global North can see a crisis as something happening internationally, while people living through it experience it as local and ongoing. That distinction is one reason to let [affected communities define the crisis](/concepts/participatory-grantmaking/#the-political-point).
 
-Read this as a counterweight to the integrative response above, not a refutation of it. A framing wide enough to see how crises connect is useful; one that makes them sound like weather, with no authors and no beneficiaries, is not.
+A broad framing can show how crises connect. The breakout discussion asks what a label like "polycrisis" might leave out.
 
 ## Sources
 
