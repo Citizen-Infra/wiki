@@ -1,12 +1,13 @@
 // @ts-check
 import { defineConfig } from 'astro/config';
+import { unified } from '@astrojs/markdown-remark';
 import starlight from '@astrojs/starlight';
 import starlightLinksValidator from 'starlight-links-validator';
 import { rehypeScrollTables } from './scripts/rehype-scroll-tables.mjs';
 
 export default defineConfig({
   site: 'https://wiki.citizeninfra.org',
-  markdown: { rehypePlugins: [rehypeScrollTables] },
+  markdown: { processor: unified({ rehypePlugins: [rehypeScrollTables] }) },
   integrations: [
     starlight({
       // starlight-links-validator is pinned to 0.24.0: 0.24.1 has a regression that
