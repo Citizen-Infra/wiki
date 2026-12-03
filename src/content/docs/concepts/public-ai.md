@@ -54,7 +54,7 @@ Its five messages include a growing field of participation experiments, the need
 
 ## Mapping the alternatives, layer by layer
 
-Public AI is one answer among several to the concentration of AI. The Decentralization Research Center's [*Alternatives to Concentrated AI*](https://thedrcenter.org/research/alternatives-to-concentrated-ai) (Samuel Vance-Law and Kyle Bligen, October 2026) maps the others. Drawing on 36 interviews held between April and August 2026, it walks the AI "stack" one layer at a time and pairs each with working alternatives:
+Public AI is one answer among several to the concentration of AI. The Decentralization Research Center's [*Alternatives to Concentrated AI*](https://thedrcenter.org/research/alternatives-to-concentrated-ai) (Samuel Vance-Law and Kyle Bligen, October 2026) maps the others. Drawing on 36 interviews held between April and August 2026, it walks the AI "stack" one layer at a time and pairs each layer with alternatives, from open designs to working systems:
 
 | Layer | Where power concentrates | Alternatives the report maps |
 |---|---|---|

@@ -25,15 +25,9 @@ There is also a technical reason agents can't stand in for people. A 2025 benchm
 
 ## Simulation as rehearsal, not representation
 
-John Rountree and John Gastil make the strongest case for a bounded use. In the *Journal of Deliberative Democracy* (2026) they argue that **generative-AI deliberation simulations**, hypothetical discussions run "with or on behalf of" people, can "support rather than replace human judgment." Their worked example used GPT-4o to generate personas (a school counsellor, a student advocate and others) and simulate small-group talk about mental health in K-12 schools.
+John Rountree and John Gastil argue that generative AI can run hypothetical deliberations as a supplement to existing processes. Their article in the *Journal of Deliberative Democracy* (2026) illustrates the approach with a simulated discussion and argues that it should support human judgment rather than replace it.
 
-The uses they propose are mostly *around* real deliberation rather than instead of it:
-
-- **Training facilitators**, who step into a simulated discussion as it unfolds, see how the simulated participants react, and get feedback on their interventions.
-- **Time-sensitive consultation**, such as a draft discussion of trade-offs that an official can put in front of real communities within days of a crisis, as a starting point for their input.
-- **Research and teaching**: cheaper deliberation experiments, and classroom deliberation without heavy organising.
-
-They are explicit about the limits. Models carry the biases of their training data, including language bias and a skew toward better-off, Western voices, and the companies behind them are not transparent about that data. Simulated "absent perspectives" are acceptable only in low-stakes settings and never instead of reaching marginalised people, which "risks further marginalizing the perspectives that are simulated." Giving AI the power to decide policy or advise policymakers in an inscrutable way, they write, would undermine the role of citizen voices. That is the same line this page draws: rehearse with simulations, but never let them stand in for the public.
+That is an argument for a bounded use, not evidence that simulated participants represent the public or can decide on its behalf. The distinction remains the one this page draws: a rehearsal is not a substitute for hearing from people.
 
 ## Sources
 
