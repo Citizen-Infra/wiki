@@ -1,12 +1,13 @@
 // @ts-check
 import { defineConfig } from 'astro/config';
+import { unified } from '@astrojs/markdown-remark';
 import starlight from '@astrojs/starlight';
 import starlightLinksValidator from 'starlight-links-validator';
 import { rehypeScrollTables } from './scripts/rehype-scroll-tables.mjs';
 
 export default defineConfig({
   site: 'https://wiki.citizeninfra.org',
-  markdown: { rehypePlugins: [rehypeScrollTables] },
+  markdown: { processor: unified({ rehypePlugins: [rehypeScrollTables] }) },
   integrations: [
     starlight({
       // starlight-links-validator is pinned to 0.24.0: 0.24.1 has a regression that
@@ -84,6 +85,7 @@ export default defineConfig({
             { slug: 'concepts/network-societies' },
             { slug: 'concepts/movements-not-arguments' },
             { slug: 'concepts/deep-democracy' },
+            { slug: 'concepts/open-space' },
           ]},
           { label: 'The commons', collapsed: true, items: [
             { slug: 'concepts/the-commons' },
@@ -225,6 +227,7 @@ export default defineConfig({
           { slug: 'stories/outer-sunset' },
           { slug: 'stories/community-supplies' },
           { slug: 'stories/on-the-table' },
+          { slug: 'stories/om-sleiman-farm' },
         ]},
         { label: 'Ecosystem', items: [
           { slug: 'ecosystem/overview' },

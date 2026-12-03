@@ -15,6 +15,8 @@ test('the compiled site retains its article subject, framework navigation and se
     if (feature === 'data-cibc-theme') assert.match(html, /dataset\.cibcTheme/);
     else assert.ok(html.includes(feature), feature);
   }
+  assert.match(html, /<button[^>]*popovertarget="starlight__sidebar"/);
+  assert.doesNotMatch(html, /starlight-menu-button/);
   assert.match(html, /id="why-choose-people-at-random"/);
   assert.match(html, /href="#why-choose-people-at-random"/);
 });
@@ -55,6 +57,7 @@ test('default framework footer features and font-licence access remain present',
 test('compiled styling includes the canonical large type and contextual inverse focus roles', () => {
   const css = readdirSync('dist/_astro').filter(name => name.endsWith('.css')).map(name => read(`dist/_astro/${name}`)).join('\n');
   for (const role of ['--cibc-text-body', '--cibc-text-caption', '--cibc-color-focus-inverse', '--cibc-color-on-surface-strong', '--sl-color-bg-sidebar']) assert.ok(css.includes(role), role);
+  assert.match(css, /@supports not selector\(:popover-open\)\{(?!@media)/, 'legacy fallback must not depend on transformed media-query range syntax');
   assert.match(css, /focus-visible/);
   assert.match(css, /prefers-reduced-motion/);
   assert.match(css, /forced-colors/);

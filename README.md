@@ -14,7 +14,7 @@ This resource is published and stewarded by the **Citizen Infrastructure Builder
 
 ## Run it locally
 
-Requires Node ≥ 22.12.
+Requires Node ≥ 22.23.4 (the project and Netlify select the latest Node 22 patch).
 
 ```bash
 npm install
@@ -27,7 +27,7 @@ npm run preview   # preview the built site
 
 The source consumes [Citizen-Infra/design-system](https://github.com/Citizen-Infra/design-system) `0.2.0-draft.1`, pinned in both package manifests to immutable HTTPS Git revision `6df5682711d11d1dde20453d0e06a78aca48b34f`. `src/styles/open-index.css` maps its roles into Starlight without creating another palette or replacing the framework's search, sidebar or theme controller. Public Sans is bundled locally through the package CSS; no font CDN is used. Desktop retains the shared expressive type scale. The wiki's mobile adapter uses an 18px-equivalent reading size, 16px controls/navigation, 14px metadata and 30px article headings, with at least 44px-equivalent controls. These application-only overrides use rem units, preserve user resizing and do not change the shared package.
 
-`FoundationHead.astro` mirrors Starlight's resolved theme without another preference store, measures the intrinsic masthead for correct fixed-position offsets at enlarged text, and reflects accessible menu/search labels without replacing their interaction handlers. It omits Starlight's unresolved default favicon reference when no `public/favicon.svg` exists; no replacement artwork is generated. `FoundationFooter.astro` retains the default footer and adds access to the Public Sans OFL notice. Markdown tables retain their original content and native semantics inside labelled, keyboard-focusable scroll regions. No new logo or image artwork is included.
+`FoundationHead.astro` mirrors Starlight's resolved theme without another preference store, measures the intrinsic masthead for correct fixed-position offsets at enlarged text, and reflects accessible search labels without replacing their interaction handlers. Starlight's native popover owns the mobile menu and remains available without JavaScript; the adapter only styles its button and open state. It omits Starlight's unresolved default favicon reference when no `public/favicon.svg` exists; no replacement artwork is generated. `FoundationFooter.astro` retains the default footer and adds access to the Public Sans OFL notice. Markdown tables retain their original content and native semantics inside labelled, keyboard-focusable scroll regions. No new logo or image artwork is included.
 
 Page headings wrap at word boundaries, with emergency wrapping only when one token exceeds the entire column. At the desktop contents breakpoint, the right rail has its own responsive 10–14rem width and compact 1rem link text, independent of the left navigation. The article receives the remaining space, with its maximum width tied to the shared 68ch reading measure rather than a smaller fixed-width cap; the contents scrolls in its own sticky column below the masthead.
 

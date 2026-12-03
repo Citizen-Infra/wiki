@@ -23,8 +23,15 @@ Between the two poles sits a subtler use. Tools like [Gemot](/toolkit/decide-tog
 
 There is also a technical reason agents can't stand in for people. A 2025 benchmark, *HugAgent*, found that models recover a person's stated beliefs reasonably well but "struggle to predict belief updates under intervention": they can repeat what someone thinks, not how that person would respond to an argument they haven't met. Responding to new arguments is the whole point of deliberation. See [recursive representation](/concepts/recursive-representation/).
 
+## Simulation as rehearsal, not representation
+
+John Rountree and John Gastil argue that generative AI can run hypothetical deliberations as a supplement to existing processes. Their article in the *Journal of Deliberative Democracy* (2026) illustrates the approach with a simulated discussion and argues that it should support human judgment rather than replace it.
+
+That is an argument for a bounded use, not evidence that simulated participants represent the public or can decide on its behalf. The distinction remains the one this page draws: a rehearsal is not a substitute for hearing from people.
+
 ## Sources
 
 - OECD and Bertelsmann Stiftung, [“Replacing citizen participation with simulations”](https://www.oecd.org/en/publications/artificial-intelligence-and-the-future-of-citizen-participation_a1ee2e0a-en/full-report/mapping-the-risks-and-challenges-of-using-ai-for-citizen-participation_f3ffbba1.html#section-d1e8126-961b2d1764), in *Artificial Intelligence and the Future of Citizen Participation* (2026).
 - Matt Stempeck, with audience discussion (including the person-owned-twin counterpoint), "Civic AI" — Metagov seminar, 2025: [youtube.com/watch?v=SonfdR0_h2w](https://www.youtube.com/watch?v=SonfdR0_h2w)
 - [Gemot](https://gemot.dev/) — an open-source multi-agent deliberation tool that builds agents from published positions and surfaces cruxes rather than summaries
+- John Rountree and John Gastil, ["The Case for Using Generative AI to Run Deliberation Simulations"](https://delibdemjournal.org/article/id/1625), *Journal of Deliberative Democracy* (2026), doi:10.16997/jdd.1625.

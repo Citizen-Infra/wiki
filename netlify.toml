@@ -3,7 +3,7 @@
   publish = "dist"
 
 [build.environment]
-  # Astro 6 requires Node >=22.12; "22" resolves to the latest 22.x on Netlify.
+  # Astro 7 requires Node >=22.23.4; "22" resolves to the latest 22.x on Netlify.
   NODE_VERSION = "22"
 
 # The wiki moved to wiki.citizeninfra.org on 2026-08-02. Setting a primary
