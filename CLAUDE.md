@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## What this is
 
-The public **Citizen Infrastructure** wiki — a free, plain-language resource **for citizens** about citizen infrastructure (deliberation, civic tech, the commons, real-world run reports). Built with **Astro 6 + Starlight**, deployed to **wiki.citizeninfra.org**.
+The public **Citizen Infrastructure** wiki — a free, plain-language resource **for citizens** about citizen infrastructure (deliberation, civic tech, the commons, real-world run reports). Built with **Astro 7 + Starlight**, deployed to **wiki.citizeninfra.org**.
 
 The audience is the **citizen**, not a CIBC member. CIBC is the *steward/publisher*, not the subject — anything about membership, governance, or joining the collective lives in Notion (cibc.notion.site) and is only linked from here, never described as the wiki's topic. The reader-facing positioning is on the `about` page.
 
@@ -16,7 +16,7 @@ npm run build     # production build → dist/ (also builds the Pagefind search 
 npm run preview   # serve the built dist/ locally
 ```
 
-Node **≥22.12** (Netlify pins `NODE_VERSION=22`). Run `npm run build` before deploying any change that can affect the published site — content under `src/`, public assets, navigation/configuration, dependencies, or build tooling. Repository-only governance and workflow documentation does not require a local Astro build. The required `build` workflow classifies PR files, runs the full build for any site-affecting or unknown path, and records a successful no-build result only when every changed path is explicitly allowlisted as repository documentation. The **`starlight-links-validator`** plugin fails the build on any broken internal link or heading anchor (so dead `[x](/section/slug/)` links can no longer ship silently), and Starlight errors on sidebar `slug`s that have no page. The orphan case — a page that exists but was never wired into the sidebar — is caught by a `prebuild` check (`scripts/check-sidebar.mjs`, run automatically before every `npm run build`): it fails the build and names any `.md`/`.mdx` with no sidebar `slug`. So the three failure modes (broken link, missing page, orphan page) are all build-gated when the site can change.
+Node **≥22.23.4** (Netlify pins `NODE_VERSION=22`). Run `npm run build` before deploying any change that can affect the published site — content under `src/`, public assets, navigation/configuration, dependencies, or build tooling. Repository-only governance and workflow documentation does not require a local Astro build. The required `build` workflow classifies PR files, runs the full build for any site-affecting or unknown path, and records a successful no-build result only when every changed path is explicitly allowlisted as repository documentation. The **`starlight-links-validator`** plugin fails the build on any broken internal link or heading anchor (so dead `[x](/section/slug/)` links can no longer ship silently), and Starlight errors on sidebar `slug`s that have no page. The orphan case — a page that exists but was never wired into the sidebar — is caught by a `prebuild` check (`scripts/check-sidebar.mjs`, run automatically before every `npm run build`): it fails the build and names any `.md`/`.mdx` with no sidebar `slug`. So the three failure modes (broken link, missing page, orphan page) are all build-gated when the site can change.
 
 ## Deploy
 

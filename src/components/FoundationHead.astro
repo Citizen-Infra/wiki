@@ -11,7 +11,7 @@ if (!existsSync(resolve('public/favicon.svg'))) {
 }
 ---
 <DefaultHead {...Astro.props} />
-<noscript set:html={'<style>.page>header.header{position:static}.main-frame{padding-top:0}mobile-starlight-toc nav{position:static}site-search,starlight-menu-button,starlight-theme-select{display:none}</style>'} />
+<noscript set:html={'<style>.page>header.header{position:static}.main-frame{padding-top:0}mobile-starlight-toc nav{position:static}site-search,starlight-theme-select{display:none}.sidebar .sl-menu-button{position:absolute;top:var(--sl-nav-pad-y)}</style>'} />
 <script is:inline>
   (() => {
     const root = document.documentElement;
@@ -55,15 +55,6 @@ if (!existsSync(resolve('public/favicon.svg'))) {
     // push the article down by the height of the entire heading list.
     new ResizeObserver(syncContentsHeight).observe(contents);
     syncContentsHeight();
-  }
-
-  const menu = document.querySelector('starlight-menu-button');
-  if (menu) {
-    const syncExpanded = () => menu.querySelector('button')?.setAttribute(
-      'aria-expanded', menu.getAttribute('aria-expanded') === 'true' ? 'true' : 'false'
-    );
-    new MutationObserver(syncExpanded).observe(menu, { attributes: true, attributeFilter: ['aria-expanded'] });
-    syncExpanded();
   }
 
   const search = document.querySelector('site-search');

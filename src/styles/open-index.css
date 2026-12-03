@@ -98,8 +98,8 @@ header.header .right-group { justify-content: flex-end; flex-wrap: wrap; gap: va
 header.header > .header > .sl-flex { min-width: 0; }
 site-search button[data-open-modal] { min-height: var(--cibc-control-height); height: auto; min-width: var(--cibc-control-height); font-size: var(--cibc-text-ui); border-radius: var(--cibc-radius-control); }
 site-search button[data-open-modal] > :is(span,kbd) { flex-shrink: 0; }
-starlight-menu-button button { box-shadow: none; border-radius: var(--cibc-radius-control); background: var(--cibc-color-action); color: var(--cibc-color-on-action); }
-starlight-menu-button[aria-expanded='true'] button { background: var(--cibc-color-action-hover); color: var(--cibc-color-on-action); }
+.sl-menu-button { box-shadow: none; border-radius: var(--cibc-radius-control); background: var(--cibc-color-action); color: var(--cibc-color-on-action); }
+.sl-menu-button:has(~ :popover-open) { background: var(--cibc-color-action-hover); color: var(--cibc-color-on-action); }
 starlight-theme-select { min-width: 0; max-width: 100%; }
 starlight-theme-select select { min-height: var(--cibc-control-height); max-width: 100%; font-size: var(--cibc-text-ui); }
 .social-icons a { display: inline-flex; align-items: center; justify-content: center; min-width: var(--cibc-control-height); min-height: var(--cibc-control-height); }
@@ -199,7 +199,7 @@ site-search dialog :focus-visible { outline: var(--cibc-focus-width) solid var(-
   header.header > .header { grid-template-columns: minmax(0, 1fr) var(--sl-menu-button-size) var(--sl-menu-button-size); gap: var(--cibc-space-2); }
   header.header .title-wrapper { grid-column: 1; }
   header.header > .header > .sl-flex:not(.title-wrapper):not(.right-group) { grid-column: 2; }
-  starlight-menu-button button { top: calc(var(--sl-nav-height) - var(--sl-nav-pad-y) - var(--sl-menu-button-size)); }
+  .sl-menu-button { top: calc(var(--sl-nav-height) - var(--sl-nav-pad-y) - var(--sl-menu-button-size)); }
   .site-title { font-size: 1.125rem; }
   .sidebar-content { padding-inline: 1rem; }
   .sidebar-content a { font-size: var(--cibc-text-ui); }
@@ -208,6 +208,17 @@ site-search dialog :focus-visible { outline: var(--cibc-focus-width) solid var(-
   .hero { padding-block: var(--cibc-space-8); }
   site-search button[data-close-modal] { position: static; align-self: flex-end; }
   #starlight__search { --sl-search-cancel-space: 0px; }
+}
+/* Without native popovers, use a simple in-flow header, navigation and article.
+   No breakpoint or visual reordering: older engines must not leave a fixed
+   overlay over the article or disagree with sequential keyboard navigation. */
+@supports not selector(:popover-open) {
+  .sl-menu-button { display: none; }
+  .page > header.header { position: static; }
+  .sidebar-pane { position: static; display: block; inset: auto; width: 100%; height: auto; }
+  .sidebar-content { height: auto; }
+  .main-frame { padding-top: 0; padding-inline-start: 0; }
+  mobile-starlight-toc nav { position: static; }
 }
 /* Retain full-word title space when the reader enlarges text. The query uses
    the masthead's available inline size, not a fixed-height phone assumption. */

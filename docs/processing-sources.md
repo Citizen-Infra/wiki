@@ -18,7 +18,7 @@ npm install
 npm run build      # must pass before you touch anything — it's the gate
 ```
 
-Node **≥22.12**. Netlify pins `NODE_VERSION=22`.
+Node **≥22.23.4**. Netlify pins `NODE_VERSION=22`.
 
 ### What you need access to
 
