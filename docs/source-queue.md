@@ -252,6 +252,8 @@ Substantive sources surfaced in past @citizen_infra link digests (articles/repor
 
 Sources handed in directly (never posted to the @citizen_infra group). Same routing as the rest.
 
+- [ ] #173 — https://thecynefin.co/handing-on-a-torch/ — Dave Snowden, “Handing on a torch” (27 October 2026). Earlier extraction recorded a Cynefin field-guide launch; the public URL returned 404 on 3 December. Launch-specific claims and the broken Library citation are withheld until a working source or retained primary passages can be checked.
+
 - [ ] https://starandshadow.org.uk/id/9462/ — Win-Win workshop: primary event description of the Win-Win Alliance's approach to common aims and collective problem-solving. [Tier 2]
 - [ ] https://ko-fi.com/winwinalliance — Win-Win Alliance, “Beyond the Noise”: the group’s own description of its course on disinformation and critical thinking. [Tier 2]
 
@@ -267,8 +269,6 @@ Sources handed in directly (never posted to the @citizen_infra group). Same rout
 - [x] https://www.linkedin.com/pulse/sortition-goes-back-further-brussels-than-many-people-hugh-pope-73rmf — Hugh Pope (essay): "Sortition goes back further in Brussels than many people think" → concepts/sortition ("Not only ancient" section) + library [Tier 1]
 - [x] https://www.cambridge.org/core/journals/data-and-policy/article/ai-and-citizen-participation-a-political-economy-lens/2A4CC7AAA4F24F5C10CFC9D606EE5E5B — Davies & Devine (*Data & Policy* 8, 2026, e33; CC BY): "AI and citizen participation: a political economy lens" — who builds, funds, and adopts civic-AI tools shapes which ever reach citizens; structural forces favour incumbents (seven builder archetypes / three funding models / four adopters) → concepts/who-builds-civic-ai (NEW page) + library [Tier 1, civic-AI] (2026-07-20)
 
-- [ ] https://thecynefin.co/handing-on-a-torch/ — Dave Snowden, “Handing on a torch” (27 October 2026). Public launch essay for the practitioner field guide and its links to the Cynefin wiki and planned virtual Hexi environment.
-- [ ] https://publications.jrc.ec.europa.eu/repository/handle/JRC123629 — Dave Snowden and Alessandro Rancati, “Managing complexity (and chaos) in times of crisis” (European Commission JRC, 2021). Cynefin-inspired field guide for decision makers; publisher record verified, full guide not yet ingested.
 
 - [ ] https://github.com/atlanai/ai-registry — AI Registry — Atlan’s open registry specification; potential reference for portable artifact identity, versioning and distribution. Distinguish packaging from protocol execution or review. [Context Conference 2026, 2026-10-28; public source; Tier 3, interoperability/shared knowledge]
 - [ ] https://github.com/GoogleCloudPlatform/open-knowledge-format — Open Knowledge Format (OKF) — Google Cloud’s markdown and YAML knowledge-bundle format; potential reference for portable, inspectable shared knowledge and provenance. [Context Conference 2026, 2026-10-28; public source; Tier 3, interoperability/shared knowledge]
@@ -286,14 +286,12 @@ Sources handed in directly (never posted to the @citizen_infra group). Same rout
 
 ### From the Telegram digest
 
-- [ ] https://identitywoman.net/how-open-protocols-are-a-key-part-of-regenerative-technology/ — Kaliya Young: an argument that regenerative-tech intentions only survive on an open-protocol substrate, responding to the Regenerative Tech Project's three-layer framework.
 - [ ] https://www.youtube.com/watch?v=F1HPjE6YKGo — Democracy Innovators Podcast (Carlo Michaelis): Ryan Koch of the Civic Tech Chat podcast on civic innovation and effective use of AI.
 - [ ] https://www.youtube.com/watch?v=jpUzEpXYDkc — Democracy Innovators Podcast: Simon Horton on negotiation, conflict resolution, and how AI can help end war.
 - [ ] https://www.youtube.com/watch?v=4A9zymQfiMo — Democracy Innovators Podcast: Gianluca Misuraca (Inspiring Futures) on AI in the public sector.
 - [ ] https://www.youtube.com/watch?v=EOruN8vaVao — Democracy Innovators Podcast: Anthony Zacharzewski (Democratic Society) on democratic infrastructure, participation and power.
 - [ ] https://www.youtube.com/watch?v=awAFuA7saXg — Democracy Innovators Podcast: Alvaro Oleart on the instrumentalisation of EU participation processes and the limits of AI for democracy.
 - [ ] https://www.youtube.com/watch?v=gfdMqfOcNZw — Democracy Innovators Podcast: Alberto Fernandez Gibaja (International IDEA) on technology and democracy.
-- [ ] https://networknations.substack.com/p/network-nations-a-primer — Felix Beer, Primavera De Filippi and Lovisa Björna: translocal self-governance defined against the Network State, through functional sovereignty, commons governance and entanglement.
 - [ ] https://fermonge.substack.com/p/we-need-semantic-alignment-on-ai — Simone Maria Parazzoli and Fernando Monge: three dimensions separating "citizen agents" (ownership, autonomy, specialization), with the World Bank-led RADAR benchmark across 166 countries.
 - [ ] https://creativebureaucracy.org/creative-bureaucracy-festival-award-2026-audrey-tang-trust-and-democracy — Audrey Tang's Creative Bureaucracy Festival Award transcript: the 111-line text to 200,000 numbers, a 447-person mini-public, and the scam-ad law that followed.
 - [ ] https://www.youtube.com/watch?v=yiBaevPeuCY — Democracy Innovators Podcast: Olivier Schulbaum (Platoniq) on starting assemblies with those most affected, and GRID, an AI agent carrying a legislative-theatre "joker".
@@ -302,7 +300,6 @@ Sources handed in directly (never posted to the @citizen_infra group). Same rout
 - [ ] https://www.youtube.com/watch?v=E9v_mHQ_yaQ — Democracy Innovators Podcast: Thomas Lorenz on Brief nach Berlin, which uses handwritten letters as a lower-barrier connection between citizens and politicians.
 - [ ] https://www.youtube.com/watch?v=eDdUyT8DUYM — Democracy Innovators Podcast: Malik Lakoubay (Dark Matter Labs) on financing civic infrastructure and democratic innovation.
 - [ ] https://www.youtube.com/watch?v=KskMVkG6VJ0 — Democracy Innovators Podcast: Terry Bouricius explains multi-body sortition for democratic lawmaking; potential enrichment for the existing concept page beyond its book source.
-- [ ] https://protocol-institute.org/events/protocol-symposium-2026/ — Protocol Institute, Protocol Symposium 2026 (21–25 Sep, recordings with transcripts): Kaliya Young, "Group Brains: Minds Made of People" (a study of the IETF); Kaliya Young and Kevin Triplett, "The Nature of Trust"; Nathan Schneider, "Virtues for a Protocol Society".
 
 - [ ] https://informationaldemocracy.substack.com/p/faithful-at-the-mast — Andrew Sorota, Faithful at the Mast (11 November 2026): tracking, citizen judgment and inward/outward evaluation for political AI agents; extends the existing recursive-representation coverage.
 - [ ] https://www.sitra.fi/en/projects/the-future-of-work-based-immigration/ — Sitra and Finland's Ministry of Economic Affairs and Employment: work-based immigration programme combining dialogues, Voxit, a planned 100-person citizens' assembly and Kuutio; recommendations due February 2027, with evaluation still to follow.
@@ -317,6 +314,10 @@ Sources handed in directly (never posted to the @citizen_infra group). Same rout
 
 ## Processed
 
+- [x] #174 — https://publications.jrc.ec.europa.eu/repository/handle/JRC123629 — Snowden & Rancati, JRC Cynefin crisis field guide (2021) · 2026-11-05; reviewed 2026-12-03 · earlier extraction records publisher metadata and visually read key pages of the 72-page guide. New Cynefin concept and Library retain the framework, four stages and human sensor networks; exact quotations and detailed action-page instructions were removed because the current retrieval route did not deliver the guide.
+- [x] #175 — https://identitywoman.net/how-open-protocols-are-a-key-part-of-regenerative-technology/ — Kaliya Young, open protocols and regenerative tech (6 Aug 2026) · 2026-11-05 · essay read; "Protocols for people, not just messages" section in concepts/protocol, Library
+- [x] #176 — https://networknations.substack.com/p/network-nations-a-primer — Beer, De Filippi, Björna & Network Nations Alliance, Network Nations primer (3 Sep 2026) · 2026-11-05; reviewed 2026-12-03 · complete byline and hypothetical bioregional example checked; network-nations section in concepts/network-societies, Library
+- [x] #177 — https://protocol-institute.org/events/protocol-symposium-2026/ — Protocol Institute, Protocol Symposium 2026 (21–25 Sep) · 2026-11-05 · archive + programme data; three named talks summarised from speakers' abstracts in concepts/protocol (recordings exist, transcripts not yet reviewed), Library
 - [x] #168 — https://delibdemjournal.org/article/id/1625 — Rountree & Gastil, deliberation simulations (JDD 2026) · 2026-11-05; reviewed 2026-12-03 · original extraction records a full article read; synthetic-participation and Library now retain the abstract-supported argument for supplementing human judgment. Model version, worked-example details and exact limitations wording are held out pending reconciliation with the published text.
 - [x] #169 — https://medium.com/jigsaw/helping-civic-leaders-hear-every-voice-5704646900d6 — Jigsaw, "Helping civic leaders hear every voice" (22 Sep 2026) · 2026-11-05; reviewed 2026-12-03 · post read via the Jigsaw RSS feed; announced Partner Program (30-locality target, eight first-wave municipalities, offer in five new states via NGA + Napolitan, funders and platform partners) in ai-sensemaking, the ecosystem Jigsaw entry and Library. Announcement, not an outcome evaluation.
 - [x] #167 — https://www.noemamag.com/let-the-people-decide-the-pace-of-frontier-ai/ — Landemore & Tang, "Let The People Set The Pace Of Frontier AI" (Noema, 23 Sep 2026) · 2026-11-05; reviewed 2026-12-03 · Global Citizens' Assembly on AI proposal in democratising-ai and Library; funding safeguards bind funders, and a revised EU code is proposed rather than an existing enforcement duty.
