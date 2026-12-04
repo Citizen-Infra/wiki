@@ -140,8 +140,10 @@ starlight-theme-select select { min-height: var(--cibc-control-height); max-widt
 .starlight-aside { border-inline-start-width: 1px; }
 .starlight-aside__content a { color: var(--sl-color-asides-text-accent); }
 .wiki-table-scroll { position: relative; overflow-x: auto; max-width: 100%; margin-block: var(--cibc-space-6); scrollbar-color: var(--cibc-color-control-border) var(--cibc-color-surface); }
-.sl-markdown-content .wiki-table-scroll table { display: table; width: max-content; min-width: 100%; max-width: none; margin: 0; font-size: var(--cibc-text-ui); }
-.sl-markdown-content :is(th,td) { padding: var(--cibc-space-3) var(--cibc-space-4); }
+.sl-markdown-content .wiki-table-scroll table { display: table; table-layout: fixed; width: 100%; max-width: 100%; margin: 0; font-size: var(--cibc-text-ui); }
+.sl-markdown-content :is(th,td):first-child { width: 33%; }
+.sl-markdown-content :is(th,td) { padding: var(--cibc-space-3) var(--cibc-space-4); white-space: normal; overflow-wrap: break-word; }
+.sl-markdown-content :is(th,td) :is(a,code) { overflow-wrap: anywhere; }
 .expressive-code { --ec-codeFontFamily: var(--cibc-font-mono); --ec-codeFontSize: var(--cibc-text-ui); --ec-uiFontFamily: var(--cibc-font-sans); --ec-uiFontSize: var(--cibc-text-caption); }
 .font-licence { margin-block: var(--cibc-space-6) 0; font-size: var(--cibc-text-caption); color: var(--cibc-color-text-secondary); }
 
@@ -203,6 +205,7 @@ site-search dialog :focus-visible { outline: var(--cibc-focus-width) solid var(-
   .site-title { font-size: 1.125rem; }
   .sidebar-content { padding-inline: 1rem; }
   .sidebar-content a { font-size: var(--cibc-text-ui); }
+  .sl-markdown-content :is(th,td) { padding-inline: var(--cibc-space-2); }
   mobile-starlight-toc summary { font-size: var(--cibc-text-ui); padding-block: var(--cibc-space-1); }
   .card-grid { padding: var(--cibc-space-4); }
   .hero { padding-block: var(--cibc-space-8); }

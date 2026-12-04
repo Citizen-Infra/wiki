@@ -1,9 +1,23 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
 import { rehypeScrollTables } from '../scripts/rehype-scroll-tables.mjs';
 
 const element = (tagName, children = [], properties = {}) => ({ type: 'element', tagName, properties, children });
 const text = value => ({ type: 'text', value });
+
+test('article tables fit the reading column and wrap cell text instead of forcing horizontal reading', () => {
+  const css = readFileSync('src/styles/open-index.css', 'utf8');
+  const table = css.match(/\.sl-markdown-content \.wiki-table-scroll table\s*\{([^}]+)\}/)[1];
+  assert.match(table, /(?:^|;)\s*width: 100%/);
+  assert.match(table, /max-width: 100%/);
+  assert.match(table, /table-layout: fixed/);
+  assert.doesNotMatch(table, /max-content|min-width/);
+  assert.match(css, /\.sl-markdown-content :is\(th,td\)\s*\{[^}]*white-space: normal;[^}]*overflow-wrap: break-word;/);
+  assert.match(css, /\.sl-markdown-content :is\(th,td\) :is\(a,code\)\s*\{ overflow-wrap: anywhere;/);
+  assert.match(css, /\.sl-markdown-content :is\(th,td\):first-child\s*\{ width: 33%;/);
+  assert.match(css, /\.wiki-table-scroll\s*\{[^}]*overflow-x: auto/);
+});
 
 test('table wrappers preserve original semantics, cells and links', () => {
   const table = element('table', [element('tbody', [element('tr', [element('td', [element('a', [text('Source')], { href: '/library/reading-and-sources/' })])])])]);
